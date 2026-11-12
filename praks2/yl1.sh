@@ -1,0 +1,2 @@
+echo "Tere, 
+see skript 
