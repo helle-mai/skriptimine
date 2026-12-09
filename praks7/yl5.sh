@@ -8,7 +8,7 @@ for (( i = 1; i <= $ri_arv; i++ ))      ### Outer for loop ###
 do
     echo -n "$i. "
 
-    for (( j = 1 ; j <= $i ; j++ )) ### Inner for loop ###
+    for (( j = 1 ; j <= $i; j++ )) ### Inner for loop ###
     do
           echo -n "*"
     done
